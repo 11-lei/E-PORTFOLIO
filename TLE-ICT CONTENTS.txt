@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+<title> TLE/ICT </title>
+<style type="text/css">
+img {display:inline; margin:auto; float:right;}
+h1 {text-align:center; color:white;}
+body {font-size:20px; font-family:Arial}
+* {box-sizing:border-box;}
+div.gallery {border:1px solid GhostWhite; background-color:FloralWhite;}
+div.gallery:hover { background-color:LightSkyBlue;}
+div.gallery img {width:100%; height:auto;}
+div.desc {padding:15px; text-align:center;}
+.responsive {padding:0 6px; float:left; width:24.99999%;}
+@media only screen and (max-width: 700px) {.responsive {width:49.99999%; margin:6px 0;}}
+@media only screen and (max-width: 500px) {.responsive {width:100%;}}.clearfix:after {content: "";display:table; clear:both;}
+img {background-color:#333; padding:10px; width:50%; margin-left:auto; margin-right:auto;}
+</style>
+</head>
+<body style="background-image:url(ICTbg.jpg); background-size:100% 100%;">
+<h1 style="font-size:60px;">TLE-ICT LESSONS</h1>
+<a href="MAIN E-PORT.html" target="_top" style="color:white;">Home</a>
+<hr>
+
+<div class="responsive">
+<div class="gallery">
+<a target="_top" href="put1.png">
+<img src="put1.png" alt="put1" width="600" height="400">
+</a>
+<h3>Lesson 1</h3>
+<div class="desc">I learned CSS and discovered its advantages and capabilities. Understanding CSS has significantly improved my efficiency. Now, I can use it much more easily, saving me time in my projects.</div>
+</div>
+</div>
+<div>
+  <img src="cap1.png" alt="cap" width="700">
+</div>
+
+<a href="T2.html" target="_top" style="color:Navy; background-color:MintCream;">Lesson 2</a>
+</body>
+</html>

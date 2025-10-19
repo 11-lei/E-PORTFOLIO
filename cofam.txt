@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title> HANNAH LEI G. LAGGUI </title>
+<style type="text/css">
+img {display:block; margin-left:auto; margin-right:auto;}
+h1 {text-align:center; background-color:SeaGreen; border:3px dashed DarkCyan; border-radius:30px; font-size:40px;}
+body {font-size:20px;}
+.center {text-align:center; margin:auto; width:50%; background-color:OliveDrab; border:3px dashed SeaGreen; padding:9px;}
+div.scroll-container {background-color:#333; overflow-y:scroll; white-space:nowrap; padding:10px; width:50%; margin:auto; aspect-ratio:3/1;}
+</style>
+</head>
+<body style="background-image:url(naturebg.jpeg); background-size:100% 100% background-repeat:no-repeat;">
+<h1 style="color:white;">MY PERSONAL SPACE</h1>
+<a href="file:///D:/Desktop/LAGGUI_E-PORTFOLIO/Introduction.html" target="_top" style="color:MediumSpringGreen; background-color:DimGrey;">Back</a>
+<br>
+<hr>
+<div class="scroll-container">
+  <img src="cof(1).jpg" alt="cof" style="width:60%;">
+  <img src="cof(2).jpg" alt="cof" style="width:60%;">
+  <img src="cof(3).jpg" alt="cof" style="width:60%;">
+</div>
+<div class="center">
+<p>These are my friends since grade 8. They are the ones who made me feel safe and comfortable ever since the first day of class. Even though we have misunderstandings sometimes, we still managed to support each other and strengthen our bond over the years. Our friendship has grown through laughter, shared experiences, and the way we always come back together after a disagreement.</p>
+</div>
+<br>
+<hr>
+<img src="Fam.jpg" alt="me" style="width:50%; display:block;">
+<div class="center">
+<p>
+These are my parents, and I feel incredibly grateful to have them in my life. They brought me into this world and have always been my guiding stars. They mean so much to me, and I truly cherish every moment we spend together learning from their wisdom and participating in our family traditions. Whenever I find myself in my darkest moments, they are the ones who light the way for me. Their support and love make all the difference, and I can't imagine my life without them.
+</p>
+</div>
+<br>
+<hr>
+<br>
+<a href="vid.html" target="_top" style="color:MediumSpringGreen; background-color:DimGrey;">Dance!</a>
+</body>
+</html>
+
+

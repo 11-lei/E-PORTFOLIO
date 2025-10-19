@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style type="text/css">
+h1 {text-align:center; font-size:40px; background-color:DarkGray;}
+h2 {text-align:left; font-size:30px;}
+a {text-decoration:none; color:black;}
+#section1 {height:900px; background-color:LightSkyBlue;}
+img {float:right;}
+</style>
+</head>
+<body style="background-image:url(eve.jpg); background-repeat:repeat;">
+
+<h1>EVENTS</h1>
+
+<div id="section1">
+  <h2 style="font-family:Georgia; color:white;"> Teacher's Day</h2>
+<img src="t.jpg" alt="buwan" style="width:20%;">
+<img src="cher.jpg" alt="symp" style="width:20%;">
+  <p style="font-family:Georgia; color:white; font-size:30px;">The most important thing I learned from the event was to appreciate teachers. I can apply what I learned in real-life situations by making an effort to make a gift and expressing my gratitudes towards my teachers. I actively participated in this event by giving roses to teachers. If I were to explain this to a classmate, I would teach them about how significant teachers are to our life and our future. Celebrating in this event is important as teachers are heroes that wear no capes and they are the one who shapes our future and knowledge.</p>
+<br><br>
+<video width="30%" height="30%" controls>
+  <source src="ms.mp4" type="video/mp4">
+  <source src="ms.ogg" type="video/ogg">
+</video>
+ <br><br><br>
+  <a href="1.html">Back</a>
+</div>
+</body>
+</html>
